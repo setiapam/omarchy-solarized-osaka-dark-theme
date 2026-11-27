@@ -1,0 +1,39 @@
+# Solarized Osaka Dark — Omarchy Theme
+# Tuned for Omarchy semantic theming, based on craftzdog/solarized-osaka.nvim
+
+mode = "dark"
+
+accent = "#29a298"             # cyan500 — signature Osaka cyan (6.03:1 on bg)
+selection = "#103a3c"          # cyan900 — deep teal selection (fg on selection 5.24:1)
+muted = "#576d74"              # base01 — comments, muted UI, ANSI bright black (3.45:1)
+
+background = "#001419"         # base04 / bg — authentic Solarized Osaka dark base
+dark_background = "#000e12"    # ~28% darker base04 — Qt chrome & unfocused surfaces
+darker_background = "#00090c"  # ~45% darker base04 — deepest canvas / shadow
+lighter_background = "#002c38" # base03 / bg_highlight — elevated surfaces & statusline
+
+foreground = "#9eabac"         # base0 — primary text (7.97:1 on bg, WCAG AAA)
+dark_foreground = "#637981"    # base00 — secondary text, bar metadata (4.11:1)
+light_foreground = "#adb7b7"   # base1 — emphasized text, graph labels (9.19:1)
+bright_foreground = "#ede7d3"  # base2 — cursor, ANSI bright white, high emphasis (15.23:1)
+
+red = "#db302d"                # red500 (4.01:1)
+yellow = "#b28500"             # yellow500 (5.61:1)
+orange = "#c94c16"             # orange500 (4.07:1)
+green = "#849900"              # green500 (5.87:1)
+cyan = "#29a298"               # cyan500 (6.03:1)
+blue = "#268bd3"               # blue500 (5.13:1)
+magenta = "#d23681"            # magenta500 (4.12:1)
+brown = "#5b220a"              # orange900 — warm dark umber
+
+bright_red = "#f55350"         # red300 (5.60:1)
+bright_yellow = "#dba400"      # yellow400 (8.37:1)
+bright_green = "#a3cc00"       # green400 (10.05:1)
+bright_cyan = "#22d2c3"        # cyan400 (9.94:1)
+bright_blue = "#46acf5"        # blue300 (7.61:1)
+bright_magenta = "#f254a0"     # magenta300 (5.88:1)
+
+# Solarized Osaka's violet500 for Omarchy Papercraft app icons (no standard key)
+icon_mark = "#6d71c4"
+# Solarized Osaka's base02 (colors.border) for subtle inactive Hyprland window borders
+hyprland_inactive_border = "rgba(063540cc)"
